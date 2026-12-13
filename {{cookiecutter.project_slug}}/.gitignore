@@ -1,0 +1,52 @@
+# --- Segurança e Credenciais ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# --- Python e Ambientes Virtuais ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# --- Dados Locais e Artefatos de ETL (Evita subir planilhas ou parquets pesados) ---
+dados_entrada/
+dados_saida/
+data/
+raw/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite3
+
+# --- Logs e Temporários ---
+logs/
+*.log
+tmp/
+temp/
+
+# --- Testes e Cache de Ferramentas ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDEs e Sistema Operacional ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

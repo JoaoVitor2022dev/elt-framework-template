@@ -1,0 +1,5 @@
+{
+  "project_name": "etl_novo_projeto",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+  "target_table": "tabela_destino"
+}
